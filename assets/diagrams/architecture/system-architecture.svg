@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="1" stop-color="#E8F1FF"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0066FF"/>
+    </marker>
+    <marker id="arrowDash" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#94A3B8"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <text x="40" y="40" font-family="Inter, Arial" font-size="22" font-weight="800" fill="#0A0E27">Thunders BigData System — System Architecture</text>
+
+  <!-- Layer band backgrounds -->
+  <g font-family="Inter, Arial" font-size="11" font-weight="700" fill="#0066FF">
+    <text x="40" y="80">DATA SOURCES</text>
+    <text x="40" y="190">INGESTION</text>
+    <text x="40" y="310">STORAGE</text>
+    <text x="40" y="440">PROCESSING &amp; AI</text>
+    <text x="40" y="560">SERVING &amp; CONSUMPTION</text>
+    <text x="40" y="700">OBSERVABILITY</text>
+  </g>
+
+  <!-- Sources row -->
+  <g font-family="Inter, Arial" font-size="11" fill="#0A0E27">
+    <rect x="40" y="90" width="160" height="40" rx="6" fill="#FFFFFF" stroke="#94A3B8"/><text x="120" y="115" text-anchor="middle">APIs / Webhooks</text>
+    <rect x="220" y="90" width="160" height="40" rx="6" fill="#FFFFFF" stroke="#94A3B8"/><text x="300" y="115" text-anchor="middle">Databases (CDC)</text>
+    <rect x="400" y="90" width="160" height="40" rx="6" fill="#FFFFFF" stroke="#94A3B8"/><text x="480" y="115" text-anchor="middle">Logs &amp; Events</text>
+    <rect x="580" y="90" width="160" height="40" rx="6" fill="#FFFFFF" stroke="#94A3B8"/><text x="660" y="115" text-anchor="middle">Files / S3</text>
+    <rect x="760" y="90" width="160" height="40" rx="6" fill="#FFFFFF" stroke="#94A3B8"/><text x="840" y="115" text-anchor="middle">IoT / Streams</text>
+    <rect x="940" y="90" width="220" height="40" rx="6" fill="#FFFFFF" stroke="#94A3B8"/><text x="1050" y="115" text-anchor="middle">SaaS Connectors</text>
+  </g>
+
+  <!-- Ingestion -->
+  <g font-family="Inter, Arial" font-size="12" font-weight="700" fill="#FFFFFF">
+    <rect x="200" y="200" width="240" height="60" rx="8" fill="#0066FF"/><text x="320" y="226" text-anchor="middle">Apache Kafka</text><text x="320" y="246" text-anchor="middle" font-weight="400" font-size="11">(event bus)</text>
+    <rect x="480" y="200" width="240" height="60" rx="8" fill="#0066FF"/><text x="600" y="226" text-anchor="middle">Flink / Spark Streaming</text>
+    <rect x="760" y="200" width="240" height="60" rx="8" fill="#0066FF"/><text x="880" y="226" text-anchor="middle">Airflow Orchestrator</text>
+  </g>
+
+  <!-- Storage -->
+  <g font-family="Inter, Arial" font-size="11" fill="#FFFFFF">
+    <ellipse cx="180" cy="335" rx="80" ry="14" fill="#00B4FF"/>
+    <path d="M100 335 v40 a80 14 0 0 0 160 0 v-40" fill="#0066FF"/>
+    <ellipse cx="180" cy="335" rx="80" ry="14" fill="none" stroke="#003D99" stroke-width="1.5"/>
+    <text x="180" y="385" text-anchor="middle">Data Lake (S3 / HDFS)</text>
+
+    <ellipse cx="420" cy="335" rx="100" ry="14" fill="#00B4FF"/>
+    <path d="M320 335 v40 a100 14 0 0 0 200 0 v-40" fill="#0066FF"/>
+    <ellipse cx="420" cy="335" rx="100" ry="14" fill="none" stroke="#003D99" stroke-width="1.5"/>
+    <text x="420" y="385" text-anchor="middle">Data Warehouse (Snowflake / BQ)</text>
+
+    <ellipse cx="680" cy="335" rx="90" ry="14" fill="#003D99"/>
+    <path d="M590 335 v40 a90 14 0 0 0 180 0 v-40" fill="#0066FF"/>
+    <ellipse cx="680" cy="335" rx="90" ry="14" fill="none" stroke="#003D99" stroke-width="1.5"/>
+    <text x="680" y="385" text-anchor="middle">Feature Store</text>
+
+    <ellipse cx="920" cy="335" rx="90" ry="14" fill="#00B4FF"/>
+    <path d="M830 335 v40 a90 14 0 0 0 180 0 v-40" fill="#0066FF"/>
+    <ellipse cx="920" cy="335" rx="90" ry="14" fill="none" stroke="#003D99" stroke-width="1.5"/>
+    <text x="920" y="385" text-anchor="middle">Metadata / Catalog</text>
+
+    <ellipse cx="1130" cy="335" rx="50" ry="14" fill="#003D99"/>
+    <path d="M1080 335 v40 a50 14 0 0 0 100 0 v-40" fill="#0066FF"/>
+    <ellipse cx="1130" cy="335" rx="50" ry="14" fill="none" stroke="#003D99" stroke-width="1.5"/>
+    <text x="1130" y="385" text-anchor="middle">Redis</text>
+  </g>
+
+  <!-- Processing & AI -->
+  <g font-family="Inter, Arial" font-size="12" font-weight="700" fill="#FFFFFF">
+    <rect x="80" y="460" width="180" height="60" rx="8" fill="#1A1F3A" stroke="#00B4FF"/><text x="170" y="495" text-anchor="middle">Spark Batch</text>
+    <rect x="280" y="460" width="180" height="60" rx="8" fill="#1A1F3A" stroke="#00B4FF"/><text x="370" y="495" text-anchor="middle">Trino / Presto</text>
+    <rect x="480" y="460" width="180" height="60" rx="8" fill="#FFD700" stroke="#FFB800"/><text x="570" y="488" text-anchor="middle" fill="#0A0E27">ML Training</text><text x="570" y="506" text-anchor="middle" fill="#0A0E27" font-size="10" font-weight="400">(Kubeflow)</text>
+    <rect x="680" y="460" width="180" height="60" rx="8" fill="#FFD700" stroke="#FFB800"/><text x="770" y="488" text-anchor="middle" fill="#0A0E27">Model Serving</text><text x="770" y="506" text-anchor="middle" fill="#0A0E27" font-size="10" font-weight="400">(KServe)</text>
+    <rect x="880" y="460" width="180" height="60" rx="8" fill="#FFD700" stroke="#FFB800"/><text x="970" y="488" text-anchor="middle" fill="#0A0E27">RAG / LLM Gateway</text>
+    <rect x="1080" y="460" width="100" height="60" rx="8" fill="#1A1F3A" stroke="#00B4FF"/><text x="1130" y="495" text-anchor="middle">Notebooks</text>
+  </g>
+
+  <!-- Serving -->
+  <g font-family="Inter, Arial" font-size="12" font-weight="700" fill="#FFFFFF">
+    <rect x="80" y="580" width="200" height="60" rx="8" fill="#1A1F3A" stroke="#00B4FF"/><text x="180" y="615" text-anchor="middle">REST / GraphQL API</text>
+    <rect x="320" y="580" width="220" height="60" rx="8" fill="#1A1F3A" stroke="#00B4FF"/><text x="430" y="608" text-anchor="middle">BI Dashboards</text><text x="430" y="626" text-anchor="middle" font-weight="400" font-size="10">(Superset / Tableau)</text>
+    <rect x="580" y="580" width="200" height="60" rx="8" fill="#1A1F3A" stroke="#00B4FF"/><text x="680" y="608" text-anchor="middle">Alerting</text><text x="680" y="626" text-anchor="middle" font-weight="400" font-size="10">(PagerDuty)</text>
+    <rect x="820" y="580" width="200" height="60" rx="8" fill="#1A1F3A" stroke="#00B4FF"/><text x="920" y="615" text-anchor="middle">Web App</text>
+    <path d="M1120 580 a20 20 0 1 0 0.1 0 z M1120 600 v40 M1100 640 h40 M1110 580 v0 a10 10 0 0 1 20 0" fill="#FFD700" stroke="#FFB800" stroke-width="2" transform="translate(0 0)"/>
+    <text x="1130" y="660" text-anchor="middle" font-size="11" fill="#0A0E27" font-weight="700">User</text>
+  </g>
+
+  <!-- Observability -->
+  <g font-family="Inter, Arial" font-size="12" font-weight="700" fill="#FFD700">
+    <rect x="40" y="710" width="1120" height="50" rx="8" fill="#0A0E27" stroke="#FFD700"/>
+    <text x="600" y="740" text-anchor="middle">Prometheus · Grafana · Loki · Jaeger (metrics · logs · traces)</text>
+  </g>
+
+  <!-- Edges (simplified) -->
+  <g fill="none" stroke="#0066FF" stroke-width="2" marker-end="url(#arrow)">
+    <!-- sources to kafka -->
+    <path d="M120 130 V170 H320 V200"/>
+    <path d="M300 130 V170 H320 V200"/>
+    <path d="M480 130 V170 H320 V200"/>
+    <path d="M660 130 V170 H320 V200"/>
+    <path d="M840 130 V170 H320 V200"/>
+    <path d="M1050 130 V170 H320 V200"/>
+    <path d="M440 230 H480"/>
+    <path d="M320 260 V310 H180 V320"/>
+    <path d="M600 260 V310 H420 V320"/>
+    <path d="M180 380 V440 H170 V460"/>
+    <path d="M420 380 V440 H370 V460"/>
+    <path d="M420 380 V440 H680 V460"/>
+    <path d="M570 520 V580 H680"/>
+    <path d="M680 520 H770 V580 H920"/>
+    <path d="M770 520 H880 V580"/>
+    <path d="M180 640 V680 H1130 V640"/>
+    <path d="M920 640 V680 H1130 V640"/>
+    <path d="M430 640 V680 H1130 V640"/>
+  </g>
+  <g fill="none" stroke="#94A3B8" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrowDash)">
+    <path d="M320 260 V710"/>
+    <path d="M770 520 V710"/>
+    <path d="M420 380 V710"/>
+  </g>
+</svg>
