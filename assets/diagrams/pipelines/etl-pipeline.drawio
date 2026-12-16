@@ -1,0 +1,28 @@
+<mxfile host="app.diagrams.net" agent="thunders-bigdata" version="22.0.0">
+  <diagram id="thunders" name="Thunders BigData System">
+    <mxGraphModel dx="1200" dy="300" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="300" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="t" value="ETL Pipeline (Extract → Transform → Load)" style="text;html=1;fontSize=18;fontStyle=1;fontColor=#0A0E27;align=left;" vertex="1" parent="1"><mxGeometry x="40" y="20" width="700" height="30" as="geometry"/></mxCell>
+        <mxCell id="e" value="Extract
+(sources)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4F8FF;strokeColor=#94A3B8;fontColor=#0A0E27;fontSize=11;" vertex="1" parent="1"><mxGeometry x="75" y="140" width="150.0" height="80" as="geometry"/></mxCell>
+        <mxCell id="s" value="Staging
+(S3 raw)" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#00B4FF;strokeColor=#0066FF;fontColor=#FFFFFF;fontSize=11;size=10;" vertex="1" parent="1"><mxGeometry x="255" y="140" width="150.0" height="80" as="geometry"/></mxCell>
+        <mxCell id="t" value="Transform
+(Spark / dbt)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFD700;strokeColor=#FFB800;fontColor=#0A0E27;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="435" y="140" width="150.0" height="80" as="geometry"/></mxCell>
+        <mxCell id="v" value="Validate
+(Great Expect.)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1A1F3A;strokeColor=#00B4FF;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1"><mxGeometry x="615" y="140" width="150.0" height="80" as="geometry"/></mxCell>
+        <mxCell id="l" value="Load
+(Warehouse)" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#003D99;strokeColor=#0066FF;fontColor=#FFFFFF;fontSize=11;size=10;" vertex="1" parent="1"><mxGeometry x="795" y="140" width="150.0" height="80" as="geometry"/></mxCell>
+        <mxCell id="m" value="Metadata
+Catalog" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1A1F3A;strokeColor=#00B4FF;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1"><mxGeometry x="975" y="140" width="150.0" height="80" as="geometry"/></mxCell>
+        <mxCell id="e6001" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#0066FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#0A0E27;fontSize=10;" edge="1" parent="1" source="e" target="s"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6002" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#0066FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#0A0E27;fontSize=10;" edge="1" parent="1" source="s" target="t"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6003" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#0066FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#0A0E27;fontSize=10;" edge="1" parent="1" source="t" target="v"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6004" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#0066FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#0A0E27;fontSize=10;" edge="1" parent="1" source="v" target="l"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6005" value="register" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#0066FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#0A0E27;fontSize=10;" edge="1" parent="1" source="l" target="m"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
