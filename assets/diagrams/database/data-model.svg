@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560">
+  <rect width="1000" height="560" fill="#F8FAFC"/>
+  <text x="30" y="40" font-family="Inter, Arial" font-size="20" font-weight="800" fill="#0A0E27">Thunders BigData System — Conceptual Data Model</text>
+  <defs>
+    <marker id="a2" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#0066FF"/></marker>
+  </defs>
+  <!-- entities -->
+  <g font-family="Inter, Arial" font-size="12" fill="#FFFFFF" font-weight="700">
+    <rect x="40" y="80" width="180" height="80" rx="8" fill="#1A1F3A" stroke="#00B4FF"/>
+    <text x="130" y="105" text-anchor="middle">TENANT</text>
+    <text x="130" y="130" text-anchor="middle" font-weight="400" font-size="10" fill="#94A3B8">id · name · plan · quota</text>
+
+    <rect x="320" y="80" width="180" height="80" rx="8" fill="#0066FF" stroke="#00B4FF"/>
+    <text x="410" y="105" text-anchor="middle">USER</text>
+    <text x="410" y="130" text-anchor="middle" font-weight="400" font-size="10" fill="#CBD5E1">id · email · role · tenant_id</text>
+
+    <rect x="600" y="80" width="200" height="80" rx="8" fill="#0066FF" stroke="#00B4FF"/>
+    <text x="700" y="105" text-anchor="middle">DATASOURCE</text>
+    <text x="700" y="130" text-anchor="middle" font-weight="400" font-size="10" fill="#CBD5E1">id · tenant_id · type · config</text>
+
+    <rect x="840" y="80" width="140" height="80" rx="8" fill="#1A1F3A" stroke="#00B4FF"/>
+    <text x="910" y="105" text-anchor="middle">AUDIT_LOG</text>
+    <text x="910" y="130" text-anchor="middle" font-weight="400" font-size="10" fill="#94A3B8">id · user_id · action</text>
+
+    <rect x="40" y="260" width="180" height="80" rx="8" fill="#0066FF" stroke="#00B4FF"/>
+    <text x="130" y="285" text-anchor="middle">PIPELINE</text>
+    <text x="130" y="310" text-anchor="middle" font-weight="400" font-size="10" fill="#CBD5E1">id · tenant_id · schedule · dag</text>
+
+    <rect x="320" y="260" width="180" height="80" rx="8" fill="#FFB800" stroke="#FFD700"/>
+    <text x="410" y="285" text-anchor="middle" fill="#0A0E27">JOB</text>
+    <text x="410" y="310" text-anchor="middle" font-weight="400" font-size="10" fill="#0A0E27">id · pipeline_id · status · rows</text>
+
+    <rect x="600" y="260" width="200" height="80" rx="8" fill="#0066FF" stroke="#00B4FF"/>
+    <text x="700" y="285" text-anchor="middle">DATASET</text>
+    <text x="700" y="310" text-anchor="middle" font-weight="400" font-size="10" fill="#CBD5E1">id · tenant_id · schema · owner</text>
+
+    <rect x="40" y="440" width="180" height="80" rx="8" fill="#FFB800" stroke="#FFD700"/>
+    <text x="130" y="465" text-anchor="middle" fill="#0A0E27">MODEL</text>
+    <text x="130" y="490" text-anchor="middle" font-weight="400" font-size="10" fill="#0A0E27">id · tenant_id · framework · metrics</text>
+
+    <rect x="320" y="440" width="180" height="80" rx="8" fill="#FFB800" stroke="#FFD700"/>
+    <text x="410" y="465" text-anchor="middle" fill="#0A0E27">DEPLOYMENT</text>
+    <text x="410" y="490" text-anchor="middle" font-weight="400" font-size="10" fill="#0A0E27">id · model_id · endpoint · replicas</text>
+  </g>
+  <!-- relationships -->
+  <g fill="none" stroke="#0066FF" stroke-width="2" marker-end="url(#a2)">
+    <path d="M410 80 V70 H130 V80"/>
+    <path d="M700 80 V70 H130 V80"/>
+    <path d="M130 260 V250 H130 V240 H130 V160"/>
+    <path d="M410 260 V240 H130 V160"/>
+    <path d="M700 260 V240 H130 V160"/>
+    <path d="M410 340 H410 V440 H410"/>
+    <path d="M410 520 H130 V520 H130 V520"/>
+    <path d="M910 160 V200 H410 V260"/>
+  </g>
+  <g font-family="Inter, Arial" font-size="10" fill="#0066FF" font-weight="700">
+    <text x="265" y="75">N:1</text>
+    <text x="420" y="75">N:1</text>
+    <text x="140" y="200">N:1</text>
+    <text x="660" y="200">N:1</text>
+    <text x="425" y="395">N:1</text>
+    <text x="265" y="535">N:1</text>
+  </g>
+</svg>
