@@ -1,0 +1,45 @@
+<mxfile host="app.diagrams.net" agent="thunders-bigdata" version="22.0.0">
+  <diagram id="thunders" name="Thunders BigData System">
+    <mxGraphModel dx="1180" dy="510" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1180" pageHeight="510" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="t" value="Kubernetes Architecture (Thunders Cluster)" style="text;html=1;fontSize=18;fontStyle=1;fontColor=#0A0E27;align=left;" vertex="1" parent="1"><mxGeometry x="40" y="20" width="800" height="30" as="geometry"/></mxCell>
+        <mxCell id="cp" value="Control Plane" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F4F8FF;strokeColor=#0066FF;fontColor=#0066FF;verticalAlign=top;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="60" y="80" width="1080" height="140" as="geometry"/></mxCell>
+        <mxCell id="api" value="kube-apiserver" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0066FF;strokeColor=#00B4FF;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="100" y="120" width="200" height="60" as="geometry"/></mxCell>
+        <mxCell id="sched" value="kube-scheduler" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0066FF;strokeColor=#00B4FF;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="320" y="120" width="200" height="60" as="geometry"/></mxCell>
+        <mxCell id="cm" value="controller-manager" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0066FF;strokeColor=#00B4FF;fontColor=#FFFFFF;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="540" y="120" width="220" height="60" as="geometry"/></mxCell>
+        <mxCell id="etcd" value="etcd
+(state store)" style="shape=cylinder3;whiteSpace=wrap;html=1;fillColor=#003D99;strokeColor=#0066FF;fontColor=#FFFFFF;fontSize=11;size=10;" vertex="1" parent="1"><mxGeometry x="780" y="120" width="160" height="60" as="geometry"/></mxCell>
+        <mxCell id="n1" value="Worker Node 1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#00B4FF;fontColor=#0A0E27;verticalAlign=top;fontSize=11;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="60" y="260" width="340" height="220" as="geometry"/></mxCell>
+        <mxCell id="kubelet1" value="kubelet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1A1F3A;strokeColor=#00B4FF;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1"><mxGeometry x="80" y="300" width="140" height="40" as="geometry"/></mxCell>
+        <mxCell id="kube-proxy1" value="kube-proxy" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1A1F3A;strokeColor=#00B4FF;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1"><mxGeometry x="240" y="300" width="140" height="40" as="geometry"/></mxCell>
+        <mxCell id="pod1a" value="Pod: api
+(Deployment)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFD700;strokeColor=#FFB800;fontColor=#0A0E27;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="80" y="360" width="140" height="60" as="geometry"/></mxCell>
+        <mxCell id="pod1b" value="Pod: worker" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFD700;strokeColor=#FFB800;fontColor=#0A0E27;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="240" y="360" width="140" height="60" as="geometry"/></mxCell>
+        <mxCell id="pod1c" value="Pod: envoy
+(sidecar mesh)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1A1F3A;strokeColor=#00B4FF;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1"><mxGeometry x="80" y="430" width="300" height="40" as="geometry"/></mxCell>
+        <mxCell id="n2" value="Worker Node 2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#00B4FF;fontColor=#0A0E27;verticalAlign=top;fontSize=11;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="430" y="260" width="340" height="220" as="geometry"/></mxCell>
+        <mxCell id="kubelet2" value="kubelet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1A1F3A;strokeColor=#00B4FF;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1"><mxGeometry x="450" y="300" width="140" height="40" as="geometry"/></mxCell>
+        <mxCell id="kube-proxy2" value="kube-proxy" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1A1F3A;strokeColor=#00B4FF;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1"><mxGeometry x="610" y="300" width="140" height="40" as="geometry"/></mxCell>
+        <mxCell id="pod2a" value="Pod: query
+(Trino)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFD700;strokeColor=#FFB800;fontColor=#0A0E27;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="450" y="360" width="140" height="60" as="geometry"/></mxCell>
+        <mxCell id="pod2b" value="Pod: ml-serve" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFD700;strokeColor=#FFB800;fontColor=#0A0E27;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="610" y="360" width="140" height="60" as="geometry"/></mxCell>
+        <mxCell id="pod2c" value="Pod: envoy" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1A1F3A;strokeColor=#00B4FF;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1"><mxGeometry x="450" y="430" width="300" height="40" as="geometry"/></mxCell>
+        <mxCell id="n3" value="Worker Node 3 (GPU)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#FFB800;fontColor=#0A0E27;verticalAlign=top;fontSize=11;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="800" y="260" width="340" height="220" as="geometry"/></mxCell>
+        <mxCell id="kubelet3" value="kubelet" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1A1F3A;strokeColor=#00B4FF;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1"><mxGeometry x="820" y="300" width="140" height="40" as="geometry"/></mxCell>
+        <mxCell id="gpu" value="NVIDIA GPU
+(device plugin)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFD700;strokeColor=#FFB800;fontColor=#0A0E27;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="980" y="300" width="140" height="40" as="geometry"/></mxCell>
+        <mxCell id="pod3a" value="Pod: ml-train
+(PyTorchJob)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFD700;strokeColor=#FFB800;fontColor=#0A0E27;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="820" y="360" width="140" height="60" as="geometry"/></mxCell>
+        <mxCell id="pod3b" value="Pod: jupyter" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFD700;strokeColor=#FFB800;fontColor=#0A0E27;fontSize=12;fontStyle=1;" vertex="1" parent="1"><mxGeometry x="980" y="360" width="140" height="60" as="geometry"/></mxCell>
+        <mxCell id="pod3c" value="Pod: envoy" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1A1F3A;strokeColor=#00B4FF;fontColor=#FFFFFF;fontSize=12;" vertex="1" parent="1"><mxGeometry x="820" y="430" width="300" height="40" as="geometry"/></mxCell>
+        <mxCell id="e14001" value="manage" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#94A3B8;strokeWidth=2;dashed=1;endArrow=open;endFill=0;fontColor=#0A0E27;fontSize=10;" edge="1" parent="1" source="api" target="n1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e14002" value="manage" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#94A3B8;strokeWidth=2;dashed=1;endArrow=open;endFill=0;fontColor=#0A0E27;fontSize=10;" edge="1" parent="1" source="api" target="n2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e14003" value="manage" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#94A3B8;strokeWidth=2;dashed=1;endArrow=open;endFill=0;fontColor=#0A0E27;fontSize=10;" edge="1" parent="1" source="api" target="n3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e14004" value="state" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#0066FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#0A0E27;fontSize=10;" edge="1" parent="1" source="api" target="etcd"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e14005" value="bind pods" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;strokeColor=#0066FF;strokeWidth=2;endArrow=block;endFill=1;fontColor=#0A0E27;fontSize=10;" edge="1" parent="1" source="sched" target="api"><mxGeometry relative="1" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
