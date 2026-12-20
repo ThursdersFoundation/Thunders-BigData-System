@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="none"/>
+      <stop offset="1" stop-color="none"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <linearGradient id="db" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="320" rx="0" fill="none"/>
+  <g transform="translate(40 40)">
+    <rect width="240" height="240" rx="54" ry="54" fill="url(#bg)"/>
+    <g transform="translate(45 117)">
+      <ellipse cx="80" cy="20" rx="80" ry="22" fill="url(#db)" opacity="0.95"/>
+      <path d="M0 20 L0 60 A80 22 0 0 0 160 60 L160 20 Z" fill="url(#db)" opacity="0.85"/>
+      <ellipse cx="80" cy="-22" rx="80" ry="22" fill="url(#db)" opacity="0.9"/>
+      <path d="M0 -22 L0 18 A80 22 0 0 0 160 18 L160 -22 Z" fill="url(#db)" opacity="0.78"/>
+      <ellipse cx="80" cy="-64" rx="80" ry="22" fill="url(#db)"/>
+      <path d="M0 -64 L0 -24 A80 22 0 0 0 160 -24 L160 -64 Z" fill="url(#db)" opacity="0.7"/>
+    </g>
+    <path d="M300 70 L210 270 L285 270 L240 442 L390 220 L310 220 L360 70 Z"
+          transform="translate(-40 -20) scale(0.62)"
+          fill="url(#bolt)" stroke="#FFFFFF" stroke-width="9" stroke-linejoin="round"/>
+  </g>
+  <text x="320" y="155" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="98" font-weight="800" fill="#FFFFFF">Thunders</text>
+  <text x="320" y="240" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="58" font-weight="500" fill="#FFFFFF">BigData System</text>
+</svg>
