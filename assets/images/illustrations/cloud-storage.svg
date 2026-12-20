@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+
+  <rect width="480" height="360" rx="20" fill="#F4F8FF"/>
+  <circle cx="60" cy="320" r="60" fill="#FFD700" opacity="0.10"/>
+  <!-- big cloud -->
+  <path d="M130 180
+           a50 50 0 0 1 50 -50
+           a70 70 0 0 1 130 -10
+           a45 45 0 0 1 40 80
+           H140 a35 35 0 0 1 -10 -20z"
+        fill="#FFFFFF" stroke="#00B4FF" stroke-width="3"/>
+  <!-- database cylinders inside cloud -->
+  <g transform="translate(200 130)">
+    <ellipse cx="40" cy="6" rx="40" ry="11" fill="#0066FF"/>
+    <path d="M0 6v18a40 11 0 0 0 80 0V6" fill="#00B4FF"/>
+    <ellipse cx="40" cy="6" rx="40" ry="11" fill="none" stroke="#003D99" stroke-width="2"/>
+    <ellipse cx="40" cy="24" rx="40" ry="11" fill="none" stroke="#003D99" stroke-width="2" opacity="0.6"/>
+  </g>
+  <!-- upload arrow -->
+  <g transform="translate(220 230)" stroke="#0A0E27" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="20" y1="0" x2="20" y2="40"/>
+    <polyline points="8,14 20,0 32,14"/>
+  </g>
+  <!-- ground -->
+  <rect x="60" y="290" width="360" height="3" rx="1.5" fill="#CBD5E1"/>
+  <!-- side device -->
+  <g transform="translate(60 250)">
+    <rect width="60" height="40" rx="6" fill="#0A0E27"/>
+    <rect x="6" y="6" width="48" height="20" rx="2" fill="#00B4FF"/>
+    <circle cx="12" cy="33" r="2" fill="#FFD700"/>
+    <circle cx="20" cy="33" r="2" fill="#94A3B8"/>
+  </g>
+  <g transform="translate(360 250)">
+    <rect width="60" height="40" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <rect x="6" y="6" width="48" height="20" rx="2" fill="#0066FF"/>
+    <circle cx="12" cy="33" r="2" fill="#FFB800"/>
+    <circle cx="20" cy="33" r="2" fill="#94A3B8"/>
+  </g>
+  <!-- title -->
+  <text x="240" y="60" text-anchor="middle" font-family="Inter,Arial" font-size="22" font-weight="800" fill="#0A0E27">Cloud Storage</text>
+  <text x="240" y="84" text-anchor="middle" font-family="Inter,Arial" font-size="13" fill="#94A3B8">Durable. Scalable. Available.</text>
+  <!-- floating bolts -->
+  <path d="M410 80 L395 115 L407 115 L400 138 L422 105 L410 105 L417 80 Z"
+        fill="#FFD700" stroke="#FFB800" stroke-width="2" stroke-linejoin="round"/>
+</svg>

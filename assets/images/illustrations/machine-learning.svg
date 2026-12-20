@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+
+  <rect width="480" height="360" rx="20" fill="#F4F8FF"/>
+  <circle cx="80" cy="80" r="40" fill="#FFD700" opacity="0.10"/>
+  <circle cx="400" cy="280" r="50" fill="#00B4FF" opacity="0.12"/>
+  <!-- left: training data card -->
+  <rect x="40" y="80" width="160" height="200" rx="12" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <text x="120" y="105" text-anchor="middle" font-family="Inter,Arial" font-size="13" font-weight="700" fill="#0A0E27">Training Data</text>
+  <g transform="translate(56 120)" font-family="Inter,Arial" font-size="10">
+    <rect width="128" height="18" rx="3" fill="#E8F1FF"/>
+    <text x="8" y="13" fill="#0A0E27">x1</text><text x="48" y="13" fill="#0A0E27">x2</text><text x="88" y="13" fill="#0A0E27">y</text>
+    <rect y="22" width="128" height="18" rx="3" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="8" y="35" fill="#94A3B8">2.3</text><text x="48" y="35" fill="#94A3B8">1.8</text><text x="88" y="35" fill="#0066FF">A</text>
+    <rect y="44" width="128" height="18" rx="3" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="8" y="57" fill="#94A3B8">5.1</text><text x="48" y="57" fill="#94A3B8">3.2</text><text x="88" y="57" fill="#FFB800">B</text>
+    <rect y="66" width="128" height="18" rx="3" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="8" y="79" fill="#94A3B8">3.8</text><text x="48" y="79" fill="#94A3B8">2.1</text><text x="88" y="79" fill="#0066FF">A</text>
+    <rect y="88" width="128" height="18" rx="3" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="8" y="101" fill="#94A3B8">6.0</text><text x="48" y="101" fill="#94A3B8">3.5</text><text x="88" y="101" fill="#FFB800">B</text>
+    <rect y="110" width="128" height="18" rx="3" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="8" y="123" fill="#94A3B8">4.2</text><text x="48" y="123" fill="#94A3B8">2.8</text><text x="88" y="123" fill="#0066FF">A</text>
+    <rect y="132" width="128" height="18" rx="3" fill="#FFFFFF" stroke="#CBD5E1"/>
+    <text x="8" y="145" fill="#94A3B8">5.7</text><text x="48" y="145" fill="#94A3B8">3.9</text><text x="88" y="145" fill="#FFB800">B</text>
+  </g>
+  <rect x="56" y="248" width="128" height="20" rx="4" fill="#0A0E27"/>
+  <text x="120" y="262" text-anchor="middle" font-family="Inter,Arial" font-size="10" font-weight="700" fill="#FFFFFF">12,480 rows</text>
+  <!-- arrow -->
+  <path d="M210 180 H250" stroke="#94A3B8" stroke-width="3" stroke-linecap="round" marker-end="url(#b)"/>
+  <defs>
+    <marker id="b" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto">
+      <path d="M0 0 L8 5 L0 10 z" fill="#94A3B8"/>
+    </marker>
+  </defs>
+  <!-- right: model output -->
+  <rect x="260" y="80" width="180" height="200" rx="12" fill="#0A0E27"/>
+  <text x="350" y="105" text-anchor="middle" font-family="Inter,Arial" font-size="13" font-weight="700" fill="#FFD700">Model</text>
+  <!-- decision boundary scatter -->
+  <g transform="translate(280 120)">
+    <rect width="140" height="100" rx="6" fill="#FFFFFF"/>
+    <line x1="0" y1="100" x2="140" y2="0" stroke="#CBD5E1" stroke-width="2" stroke-dasharray="4 3"/>
+    <circle cx="20" cy="80" r="4" fill="#0066FF"/>
+    <circle cx="40" cy="70" r="4" fill="#0066FF"/>
+    <circle cx="60" cy="60" r="4" fill="#0066FF"/>
+    <circle cx="80" cy="50" r="4" fill="#0066FF"/>
+    <circle cx="35" cy="30" r="4" fill="#FFB800"/>
+    <circle cx="70" cy="20" r="4" fill="#FFB800"/>
+    <circle cx="100" cy="10" r="4" fill="#FFB800"/>
+    <circle cx="115" cy="30" r="4" fill="#FFB800"/>
+  </g>
+  <rect x="280" y="232" width="140" height="34" rx="6" fill="#00B4FF"/>
+  <text x="350" y="254" text-anchor="middle" font-family="Inter,Arial" font-size="13" font-weight="700" fill="#FFFFFF">accuracy 0.97</text>
+  <text x="240" y="40" text-anchor="middle" font-family="Inter,Arial" font-size="20" font-weight="800" fill="#0A0E27">Machine Learning</text>
+</svg>

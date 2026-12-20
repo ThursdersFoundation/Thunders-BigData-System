@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+
+  <rect width="480" height="360" rx="20" fill="#F4F8FF"/>
+  <circle cx="400" cy="60" r="40" fill="#FFD700" opacity="0.10"/>
+  <circle cx="80" cy="300" r="50" fill="#00B4FF" opacity="0.10"/>
+  <!-- dashboard card -->
+  <rect x="40" y="60" width="400" height="260" rx="14" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="40" y="60" width="400" height="40" rx="14" fill="#0A0E27"/>
+  <rect x="40" y="86" width="400" height="14" fill="#0A0E27"/>
+  <text x="60" y="86" font-family="Inter,Arial" font-size="14" font-weight="700" fill="#FFFFFF">Analytics Dashboard</text>
+  <circle cx="412" cy="80" r="5" fill="#FFD700"/>
+  <circle cx="396" cy="80" r="5" fill="#00B4FF"/>
+  <!-- KPI tiles -->
+  <rect x="60" y="120" width="110" height="60" rx="8" fill="#E8F1FF"/>
+  <text x="72" y="142" font-family="Inter,Arial" font-size="11" fill="#94A3B8">Throughput</text>
+  <text x="72" y="166" font-family="Inter,Arial" font-size="18" font-weight="800" fill="#0A0E27">2.4 TB/s</text>
+  <rect x="185" y="120" width="110" height="60" rx="8" fill="#E8F1FF"/>
+  <text x="197" y="142" font-family="Inter,Arial" font-size="11" fill="#94A3B8">Jobs / day</text>
+  <text x="197" y="166" font-family="Inter,Arial" font-size="18" font-weight="800" fill="#0066FF">18,302</text>
+  <rect x="310" y="120" width="110" height="60" rx="8" fill="#E8F1FF"/>
+  <text x="322" y="142" font-family="Inter,Arial" font-size="11" fill="#94A3B8">Latency p99</text>
+  <text x="322" y="166" font-family="Inter,Arial" font-size="18" font-weight="800" fill="#FFB800">38 ms</text>
+  <!-- donut -->
+  <g transform="translate(120 250)">
+    <circle r="40" fill="none" stroke="#CBD5E1" stroke-width="14"/>
+    <circle r="40" fill="none" stroke="#0066FF" stroke-width="14"
+            stroke-dasharray="180 251" transform="rotate(-90)"/>
+    <circle r="40" fill="none" stroke="#FFB800" stroke-width="14"
+            stroke-dasharray="55 251" stroke-dashoffset="-180" transform="rotate(-90)"/>
+    <text y="6" text-anchor="middle" font-family="Inter,Arial" font-size="14" font-weight="800" fill="#0A0E27">72%</text>
+  </g>
+  <!-- line chart -->
+  <g transform="translate(240 200)">
+    <rect width="180" height="100" rx="6" fill="#E8F1FF"/>
+    <polyline points="10,80 35,55 60,68 85,38 110,48 135,22 165,30"
+              fill="none" stroke="#0066FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="10,80 35,55 60,68 85,38 110,48 135,22 165,30 165,90 10,90"
+              fill="#0066FF" opacity="0.12"/>
+    <circle cx="135" cy="22" r="4" fill="#FFB800"/>
+  </g>
+  <text x="150" y="312" text-anchor="middle" font-family="Inter,Arial" font-size="11" fill="#94A3B8">Distribution</text>
+  <text x="330" y="312" text-anchor="middle" font-family="Inter,Arial" font-size="11" fill="#94A3B8">Trend</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
+
+  <rect width="480" height="360" rx="20" fill="#F4F8FF"/>
+  <circle cx="240" cy="180" r="130" fill="#00B4FF" opacity="0.08"/>
+  <!-- robot head -->
+  <g transform="translate(170 90)">
+    <rect x="0" y="20" width="140" height="110" rx="22" fill="#0A0E27"/>
+    <rect x="20" y="44" width="40" height="40" rx="8" fill="#00B4FF"/>
+    <rect x="80" y="44" width="40" height="40" rx="8" fill="#00B4FF"/>
+    <circle cx="40" cy="64" r="6" fill="#FFD700"/>
+    <circle cx="100" cy="64" r="6" fill="#FFD700"/>
+    <rect x="40" y="100" width="60" height="8" rx="4" fill="#94A3B8"/>
+    <!-- antenna -->
+    <line x1="70" y1="20" x2="70" y2="6" stroke="#0A0E27" stroke-width="4"/>
+    <circle cx="70" cy="4" r="6" fill="#FFD700"/>
+  </g>
+  <!-- neural net below -->
+  <g transform="translate(120 240)" stroke="#0066FF" stroke-width="2" fill="#FFFFFF">
+    <line x1="10" y1="10" x2="100" y2="40"/>
+    <line x1="10" y1="10" x2="100" y2="80"/>
+    <line x1="10" y1="50" x2="100" y2="40"/>
+    <line x1="10" y1="50" x2="100" y2="80"/>
+    <line x1="10" y1="90" x2="100" y2="40"/>
+    <line x1="10" y1="90" x2="100" y2="80"/>
+    <line x1="100" y1="40" x2="200" y2="20"/>
+    <line x1="100" y1="40" x2="200" y2="60"/>
+    <line x1="100" y1="80" x2="200" y2="20"/>
+    <line x1="100" y1="80" x2="200" y2="60"/>
+    <circle cx="10" cy="10" r="6"/>
+    <circle cx="10" cy="50" r="6"/>
+    <circle cx="10" cy="90" r="6"/>
+    <circle cx="100" cy="40" r="6" fill="#FFD700"/>
+    <circle cx="100" cy="80" r="6" fill="#FFD700"/>
+    <circle cx="200" cy="20" r="6" fill="#0066FF"/>
+    <circle cx="200" cy="60" r="6" fill="#0066FF"/>
+  </g>
+  <!-- floating bolts -->
+  <path d="M70 70 L55 105 L67 105 L60 128 L82 95 L70 95 L77 70 Z"
+        fill="#FFD700" stroke="#FFB800" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M410 80 L395 115 L407 115 L400 138 L422 105 L410 105 L417 80 Z"
+        fill="#FFD700" stroke="#FFB800" stroke-width="2" stroke-linejoin="round"/>
+  <text x="240" y="320" text-anchor="middle" font-family="Inter,Arial" font-size="20" font-weight="800" fill="#0A0E27">Artificial Intelligence</text>
+</svg>
